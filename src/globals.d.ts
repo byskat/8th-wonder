@@ -46,10 +46,12 @@ declare global {
     pipelineModule(): XrPipelineModule;
   };
 
+  // XR8.Threejs requires THREE to be on the global scope
+  // eslint-disable-next-line no-var
+  var THREE: typeof THREE_NS;
+
   interface Window {
     THREE: typeof THREE_NS;
     XR8: typeof XR8;
   }
 }
-
-export {};
