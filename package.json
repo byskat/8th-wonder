@@ -1,0 +1,20 @@
+{
+  "name": "8th-wonder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.176.0",
+    "troika-three-text": "^0.52.4"
+  },
+  "devDependencies": {
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-basic-ssl": "^1.2.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
