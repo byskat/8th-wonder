@@ -7,7 +7,7 @@ const container = document.getElementById("app");
 if (!container) throw new Error("Missing #app element");
 
 createRoot(container).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+	<StrictMode>
+		<App />
+	</StrictMode>,
 );
